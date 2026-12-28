@@ -29,3 +29,12 @@ footer>div a{min-height:44px;display:inline-flex;align-items:center}
 .credit a:hover{color:var(--accent-ink)}
 @media(max-width:1000px){nav{gap:var(--space-4);font-size:13px}.nav-cta span{margin-left:var(--space-3)}}
 @media(max-width:650px){nav a{min-height:48px;border-bottom:1px solid var(--line)}nav a:last-child{border-bottom:1px solid var(--line);margin-top:var(--space-4);justify-content:space-between}}
+
+/* Miniaturas e espaçamentos padronizados: mesma proporção 4:5 em todas as telas */
+.portfolio-grid{gap:var(--space-7) var(--grid-gap)}
+.card-photo{height:auto;aspect-ratio:4/5}
+.card-photo img{object-position:50% 30%}
+#gallery-images img{height:auto;aspect-ratio:4/5;object-position:50% 30%}
+.outside{margin:0 var(--gutter)}
+@media(max-width:1000px){.portfolio-grid{gap:var(--space-6) var(--grid-gap)}}
+@media(max-width:650px){.portfolio-grid{gap:var(--space-6) var(--space-4)}.outside{margin:0}.card-caption{gap:var(--space-2)}.card-caption h3{font-size:22px;line-height:1.15}}
