@@ -72,3 +72,12 @@ footer>div a{min-height:44px;display:inline-flex;align-items:center}
 @media(max-width:650px){.portfolio-grid .portfolio-card:last-child:nth-child(odd){grid-column:1/-1}.portfolio-grid .portfolio-card:last-child:nth-child(odd) .card-photo{aspect-ratio:16/10}}
 @media(min-width:651px){nav a,.brand{white-space:nowrap}}
 @media(max-width:1000px) and (min-width:651px){.journey-cta{padding:var(--space-4)}.journey-cta h3{font-size:22px}.journey-cta .text-link{gap:var(--space-2);font-size:13px}}
+/* Serviços: festas e ensaios em estúdio */
+.journey-group{font:italic 30px/1.1 'Cormorant Garamond',serif;color:var(--accent-ink);margin:0 0 var(--space-5);padding-top:var(--space-5);border-top:1px solid var(--line)}
+.journey-list+.journey-group{margin-top:var(--space-8)}
+.journey-list h4{font:28px/1.1 'Cormorant Garamond',serif;margin:0 0 var(--space-2);font-weight:400}
+.journey-more{margin:var(--space-7) 0 0}
+.secondary-grid{grid-template-columns:repeat(6,1fr)}
+.secondary-grid .card-caption h3{font-size:20px}
+@media(max-width:1000px){.journey-list h4{font-size:24px}.secondary-grid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:650px){.journey-group{font-size:26px}.journey-list+.journey-group{margin-top:var(--space-7)}.journey-list h4{font-size:21px}.secondary-grid{grid-template-columns:repeat(2,1fr)}}
